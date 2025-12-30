@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aldred Pacatang - Portfolio</title>
+</head>
+<body>
+
+    <h1>Aldred Pacatang</h1>
+    <p><strong>Age:</strong> 18 years old</p>
+    <p><strong>Born:</strong> July 3, 2007</p>
+    <p><strong>Home Town:</strong> Isulan, Sultan Kudarat</p>
+
+    <hr>
+
+    <h2>Talents</h2>
+    <ul>
+        <li>Singing</li>
+        <li>Playing Instruments</li>
+        <li>Basketball</li>
+        <li>Badminton</li>
+        <li>Drawing</li>
+    </ul>
+
+    <hr>
+
+    <h2>Achievements</h2>
+    <ul>
+        <li>Elementary Graduate - Kalawag Central School</li>
+        <li>Junior High School Graduate - Isulan National High School</li>
+        <li>Senior High School Graduate - Isulan National High School</li>
+    </ul>
+
+    <hr>
+
+    <p>© 2025 Aldred Pacatang</p>
+
+</body>
+</html>
